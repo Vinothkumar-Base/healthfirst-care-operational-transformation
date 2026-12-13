@@ -3,7 +3,8 @@
 This folder contains the finalized Business Requirements Document for the HealthFirst Care Initiative.
 
 Contents:
-- HealthFirstCare_BRD_v1.pdf
+- Capstone_Project_M01L01_BRD.pdf (Business Requirements Document)
+- Requirements_Traceability_Matrix.pdf
 
 Scope Covered:
 - Problem statement
